@@ -1,0 +1,32 @@
+{
+  "n_subjects": 49,
+  "sig_encoding_L8": 116,
+  "sig_high_L8u": 111,
+  "sig_low_L1": 90,
+  "max_median_r_L8": 0.12817420065402985,
+  "best_region_L8": "RH_TempPar",
+  "sig_attention_regions": 34,
+  "sig_attention_in_encoding_regions": 34,
+  "strongest_attention_region": [
+    "RH_SalVentAttnA_FrMed",
+    0.5389795918367346
+  ],
+  "shuffled_attention_mixed_false_positive_rate": 0.21875,
+  "extension": {
+    "quiz_mean": 0.8968460648148149,
+    "quiz_sd": 0.10417621082176576,
+    "quiz_unique_values": 12,
+    "attention_vs_quiz": [
+      0.4459544660843993,
+      0.003996003996003996
+    ],
+    "encoding_vs_quiz": [
+      0.38405438665000896,
+      0.00999000999000999
+    ],
+    "attention_vs_mean_encoding": [
+      0.4970408163265305,
+      0.000999000999000999
+    ]
+  }
+}

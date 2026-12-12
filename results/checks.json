@@ -1,0 +1,25 @@
+{
+  "attention_vs_whole_brain_encoding": [
+    0.4904081632653061,
+    0.001998001998001998
+  ],
+  "n_quiz": 48,
+  "quiz_vs_attention": [
+    0.4459544660843993,
+    0.002997002997002997
+  ],
+  "quiz_vs_attention_partial_whole_brain": [
+    0.33224731365445714,
+    0.02197802197802198
+  ],
+  "quiz_vs_whole_brain_partial_attention": [
+    0.17712067281021415,
+    0.24775224775224775
+  ],
+  "fir": {
+    "median_r_fir": 0.06786023825407028,
+    "median_r_2tr": 0.05493864417076111,
+    "sig_attention_regions": 34,
+    "sig_networks": 11
+  }
+}
